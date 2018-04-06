@@ -5,3 +5,10 @@ The Player class is going to be very simple. The only things we care about it (f
 * The amount of gold the player has
 * The amount of experience points the player has
 * The player’s current level
+
+```
+public int CurrentHitPoints { get; set; }
+public int MaximumHitPoints { get; set; }
+public int Gold { get; set; }
+public int ExperiencePoints { get; set; }
+public int Level { get; set; }
