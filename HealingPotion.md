@@ -4,7 +4,7 @@ The HealingPotion class will contain the following properties:
 * The name of the healing potion
 * The plural name of the healing potion
 * The amount of healing potion
-* The player’s current level
+
 ```
 public int ID { get; set; }
 public string Name { get; set; }
